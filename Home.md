@@ -5,4 +5,4 @@
 
 ## [Instruction](https://github.com/KurbanovaE/Lab1/wiki/Instruction)
 
-## 
+## [Documentation](https://github.com/KurbanovaE/Lab1/wiki/Documentation)
