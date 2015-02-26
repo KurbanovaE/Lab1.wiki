@@ -1,6 +1,6 @@
 # Solving the problem of productivity in the workplace users` ASM in remote regions
 
-This project describes the solution to the problem of low productivity ACS users in remote regions.
+This project describes the solution to the problem of low productivity ASM users in remote regions.
 Includes the following types of virtualization:
 * Virtualization of desktops;
 * Virtualization of applications;
