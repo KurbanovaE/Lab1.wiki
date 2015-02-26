@@ -1,0 +1,1 @@
+To view the result of the work necessary to connect to the server on which the product is deployed and run console Citrix XenApp.
