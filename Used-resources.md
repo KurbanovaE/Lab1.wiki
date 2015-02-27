@@ -9,4 +9,4 @@ XenApp is the industry-leading solution for virtual application delivery, provid
 Description of possible solutions to the problem.
 
 ## Requirements for the author
-Experience with Citrix XenApp.
+Experience with Citrix XenApp 6.x or Citrix XenApp 7.x.
