@@ -1,1 +1,1 @@
-Project documentation can be read at: [http://support.citrix.com](http://support.citrix.com/proddocs/topic/xenapp-xendesktop/xa-xd-library-wrapper.html)
+Project documentation can be read at <http://support.citrix.com>
