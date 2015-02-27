@@ -1,6 +1,6 @@
 This project is about deployment of Citrix XenApp.
 The purpose of this project is solving the problems of the productivity in the workplace users` AMS in remote regions.
-The choice of solutions produced by searching possible solutions and analyze their cost.
+The choice of solutions produced by searching of possible solutions and analyze their cost.
 **Tasks of this system:**
 * Reduced requirements for the "hardware" on the client side
 * Reduced requirements for network bandwidth
