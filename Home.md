@@ -3,9 +3,9 @@
 This project describes the solution of the problem of low productivity users` ICS - [Industrial Сontrol System](https://en.wikipedia.org/wiki/Industrial_control_system) _in remote regions_.
 
 This project includes the following types of virtualization:
-* Virtualization of desktops;
-* Virtualization of applications;
-* Terminal access.
+* Virtualization of desktops
+* Virtualization of applications
+* Terminal access
 
 ## [Purposes](https://github.com/KurbanovaE/Lab1/wiki/Purposes)
 
