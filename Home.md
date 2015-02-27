@@ -1,6 +1,6 @@
 # Solving the problem of productivity in the workplace users` AMS in remote regions
 
-This project describes the solution of the problem of low productivity Automatic Management System users _in remote regions_.
+This project describes the solution of the problem of low productivity Industrial Сontrol System (for more information read <https://en.wikipedia.org/wiki/Industrial_control_system>) users _in remote regions_.
 This project includes the following types of virtualization:
 * Virtualization of desktops;
 * Virtualization of applications;
